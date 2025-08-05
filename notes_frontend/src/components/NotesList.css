@@ -1,0 +1,17 @@
+.NotesList {
+  width: 100%;
+  padding: 36px 20px 24px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(282px, 1fr));
+  gap: 19px;
+  align-items: flex-start;
+}
+
+.NotesList-empty {
+  text-align: center;
+  color: #aaa;
+  margin-top: 58px;
+  font-size: 1.2rem;
+}
+
+.NotesList-empty .emoji { font-size: 2.3em;}

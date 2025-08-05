@@ -1,0 +1,62 @@
+.Sidebar {
+  width: 235px;
+  min-width: 200px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  box-shadow: 2px 0 8px rgba(33, 150, 243, 0.02);
+}
+
+.Sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  padding: 18px 20px 0 20px;
+}
+
+.brand {
+  color: #1976D2;
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.Sidebar-create-btn {
+  background: #1976D2;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 8px 12px;
+  font-size: 0.97rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.Sidebar-create-btn:hover {
+  background: #135a99;
+}
+
+.Sidebar-search {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.Sidebar-search input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  font-size: 1rem;
+  background: #f7f7f7;
+}
+
+@media (max-width: 800px) {
+  .Sidebar { width: 100vw; min-width: unset; height: auto; flex-direction: row; border-right: none; border-bottom: 1px solid #e0e0e0; }
+  .Sidebar-header { flex-direction: column; align-items: flex-start; padding-bottom: 10px;}
+  .Sidebar-search { padding: 10px;}
+}

@@ -1,0 +1,67 @@
+.NoteCard {
+  background: #fff;
+  border: 1.3px solid #e0e0e0;
+  border-radius: 7px;
+  margin: 6px 0;
+  padding: 13px 17px 10px 17px;
+  box-shadow: 0px 2px 7px rgba(25, 118, 210, 0.07);
+  cursor: pointer;
+  transition: border 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  min-height: 64px;
+  outline: none;
+}
+
+.NoteCard.selected, .NoteCard:focus {
+  border: 1.9px solid #1976D2;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.10);
+}
+
+.NoteCard:hover {
+  box-shadow: 0 4px 18px rgba(33, 150, 243, 0.11);
+}
+
+.NoteCard-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.NoteCard-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #1976D2;
+}
+
+.NoteCard-actions button {
+  all: unset;
+  padding: 3px 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  opacity: 0.65;
+  border-radius: 3px;
+  transition: background 0.18s;
+}
+
+.NoteCard-actions button:active, .NoteCard-actions button:hover {
+  background: #e3e8fa;
+  opacity: 0.95;
+}
+.NoteCard-edt { color: #1976D2;}
+.NoteCard-del { color: #e53935;}
+.NoteCard-content {
+  margin-top: 4px;
+  color: #424242;
+  font-size: 0.97rem;
+  min-height: 18px;
+  max-height: 42px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.NoteCard-meta {
+  font-size: 11px;
+  color: #757575;
+  margin-top: 4px;
+}
+.muted { color: #aaa; font-style: italic;}

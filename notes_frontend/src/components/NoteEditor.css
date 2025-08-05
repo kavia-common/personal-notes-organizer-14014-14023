@@ -1,0 +1,70 @@
+.NoteEditor {
+  background: #fff;
+  border: 1.7px solid #e0e0e0;
+  box-shadow: 0px 2px 8px rgba(25, 118, 210, 0.10);
+  border-radius: 9px;
+  max-width: 660px;
+  margin: 30px auto 0 auto;
+  padding: 32px 34px 18px 34px;
+  display: flex;
+  flex-direction: column;
+}
+
+.NoteEditor form { display: flex; flex-direction: column;}
+
+.NoteEditor-title {
+  width: 100%;
+  font-size: 1.26rem;
+  font-weight: bold;
+  padding: 9px 11px;
+  margin-bottom: 14px;
+  border-radius: 4px;
+  border: 1px solid #ededed;
+  background: #f8fbfd;
+  color: #222;
+}
+
+.NoteEditor-content {
+  width: 100%;
+  font-size: 1.07rem;
+  padding: 11px;
+  border-radius: 4px;
+  resize: vertical;
+  min-height: 110px;
+  border: 1px solid #ececec;
+  font-family: inherit;
+  margin-bottom: 12px;
+}
+
+.NoteEditor-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 7px;
+}
+
+.NoteEditor-save {
+  background: #1976D2;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  padding: 7px 22px;
+  font-size: 1.05rem;
+  transition: background 0.17s;
+  cursor: pointer;
+}
+.NoteEditor-save:hover { background: #10509a; }
+
+.NoteEditor-cancel {
+  background: transparent;
+  color: #424242;
+  border: 1.2px solid #bbb;
+  border-radius: 7px;
+  font-weight: 600;
+  padding: 7px 18px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background 0.17s;
+}
+.NoteEditor-cancel:hover { background: #f3f7fa; }
